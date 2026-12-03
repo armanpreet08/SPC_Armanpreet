@@ -1,0 +1,11 @@
+#include <stdio.h>
+int multiplicationofnumbers(int n){
+    if(n==0){
+        return 1;
+    }
+        return n*multiplicationofnumbers(n-1);
+}
+int main(){
+    printf("%d",multiplicationofnumbers(6));
+}
+
