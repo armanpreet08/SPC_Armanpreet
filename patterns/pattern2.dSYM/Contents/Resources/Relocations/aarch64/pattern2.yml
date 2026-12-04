@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/armanpreet/Desktop/cse-G12/patterns/pattern2'
+relocations:     []
+...
