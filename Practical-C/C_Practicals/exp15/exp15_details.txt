@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 15
+
+AIM
+Write the following programs using the switch case statement: (i) to check whether an input alphabet is a vowel or a consonant, (ii) to check whether a number is positive, negative or zero.
+
+DESCRIPTION
+Two small programs that use switch-case for decision making. The first matches the entered character against the vowels (upper and lower case) using grouped cases, and the second decides the sign of a number using a switch on a comparison result.

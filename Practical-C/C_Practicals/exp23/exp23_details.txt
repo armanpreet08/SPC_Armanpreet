@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 23
+
+AIM
+Practice: for an array of integers, find all the duplicates in the array.
+
+DESCRIPTION
+Given an array of integers, the program finds the elements that occur more than once. It compares each element with the rest of the array using nested loops and prints each duplicate value.

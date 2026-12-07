@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 20
+
+AIM
+Write user-defined functions for (a) calculating factorial, (b) checking a prime number, and (c) swapping two numbers.
+
+DESCRIPTION
+This program defines separate functions for factorial, prime checking and swapping. It shows function declaration, definition, calling, parameters and return values, and the swap function can be written using pass by value and pass by reference (pointers).

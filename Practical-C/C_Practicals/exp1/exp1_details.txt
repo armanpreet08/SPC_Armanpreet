@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 1
+
+AIM
+Install a C compiler (GCC / Code::Blocks), set up the IDE, and compile and run the first "Hello, World!" program. Understand the program structure, preprocessor and compilation flow.
+
+DESCRIPTION
+This practical covers installing the GCC compiler or the Code::Blocks IDE and running a first C program. It introduces the structure of a C program (header files, main function, statements) and the stages a program goes through from source code to executable: preprocessing, compilation, assembly and linking.

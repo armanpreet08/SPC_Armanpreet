@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 29
+
+AIM
+Implement in C a program to store the information of five employees using both concepts: array of structures and array within a structure.
+
+DESCRIPTION
+The program stores details of five employees using an array of structures, and also uses an array inside the structure (for example a character array for the name or an array of salary/marks values). It shows how arrays and structures can be combined.

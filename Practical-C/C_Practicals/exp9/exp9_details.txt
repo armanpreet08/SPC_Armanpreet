@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 9
+
+AIM
+Write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + 1/2at^2, (iii) T = 2*a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+DESCRIPTION
+This program takes values as input and evaluates four formulas: velocity, distance, a mixed expression with a square root, and the hypotenuse. It uses the math.h library functions sqrt() and pow() and practises writing arithmetic expressions with correct operator precedence.

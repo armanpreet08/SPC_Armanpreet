@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 30
+
+AIM
+Write a menu-driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev, etc.
+
+DESCRIPTION
+The program shows a menu from which the user can choose a string operation: length, concatenation, copy, comparison or reverse. It uses the functions of string.h with a switch-case inside a loop; note that strrev() is not part of standard C in all compilers, so a manual reverse can be used where it is not available.

@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 5
+
+AIM
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+DESCRIPTION
+This practical demonstrates declaring and initialising variables of types int, float and char, and creating constants using const and #define. It also explains rules for naming identifiers and the difference between local and global variable scope.

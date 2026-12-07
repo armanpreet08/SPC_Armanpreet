@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 25
+
+AIM
+Use the array concept to find the transpose of a matrix.
+
+DESCRIPTION
+The transpose of a matrix is obtained by interchanging its rows and columns. The program reads a matrix into a 2D array, stores the transpose in another array and displays both.

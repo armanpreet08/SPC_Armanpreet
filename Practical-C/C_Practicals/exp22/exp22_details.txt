@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 22
+
+AIM
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+DESCRIPTION
+The program stores student marks in a one-dimensional array and traverses it to find the total, average, highest and lowest marks. It also uses two-dimensional arrays to add two matrices element by element.

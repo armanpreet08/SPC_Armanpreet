@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 27
+
+AIM
+Create a program to add two distances in inch and feet using the concept of structures.
+
+DESCRIPTION
+A structure with two members (feet and inches) represents a distance. The program adds two such distances and converts the extra inches (12 inches = 1 foot) into feet.

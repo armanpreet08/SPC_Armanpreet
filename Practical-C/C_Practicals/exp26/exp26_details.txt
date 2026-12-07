@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 26
+
+AIM
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+DESCRIPTION
+A structure is defined to group a student's roll number, name and marks. An array of such structures stores the details of many students, and the program reads and displays them using a loop.

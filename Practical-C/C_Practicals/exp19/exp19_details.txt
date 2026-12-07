@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 19
+
+AIM
+Write a program to display prime numbers between intervals using a function.
+
+DESCRIPTION
+The program reads two numbers that form an interval and prints all prime numbers between them. A user-defined function checks whether a single number is prime, which is called for each number in the interval.

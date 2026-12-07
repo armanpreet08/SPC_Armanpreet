@@ -1,0 +1,22 @@
+Subject      : Programming in C (Lab)
+Experiment No: 16
+
+AIM
+Write a program to print the following patterns:
+
+  a)  *
+      * *
+      * * *
+      * * * *
+      * * * * *
+      * * * * * *
+
+  b)       *
+          * *
+         * * *
+        * * * *
+       * * * * *
+      * * * * * *
+
+DESCRIPTION
+These programs use nested loops to print star patterns. The outer loop controls the rows and the inner loops control the spaces and the stars in each row. Pattern (a) is a left-aligned triangle and pattern (b) is a right-aligned triangle of six rows.

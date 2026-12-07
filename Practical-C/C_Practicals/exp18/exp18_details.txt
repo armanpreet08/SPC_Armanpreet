@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 18
+
+AIM
+Write programs for: (a) printing the first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) using break/continue/goto in a loop.
+
+DESCRIPTION
+This practical combines loop programs. It prints the first 10 Fibonacci numbers, finds the sum of all even numbers up to N, and demonstrates how the break, continue and goto statements change the flow of a loop.

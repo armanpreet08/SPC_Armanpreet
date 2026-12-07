@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 14
+
+AIM
+Implement a program to generate the Fibonacci series.
+
+DESCRIPTION
+The Fibonacci series starts with 0 and 1, and each following term is the sum of the previous two terms. The program generates and prints the first n terms of the series using a loop.

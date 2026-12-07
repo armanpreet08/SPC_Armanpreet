@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 2
+
+AIM
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with the main() function and basic syntax. Compile and run the program.
+
+DESCRIPTION
+A simple program that displays a message using printf(). It shows single-line and multi-line comments, the role of the main() function and its return value, and the basic syntax rules of C such as semicolons and braces.

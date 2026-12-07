@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 24
+
+AIM
+Create a program to multiply two matrices using multi-dimensional arrays.
+
+DESCRIPTION
+The program reads two matrices and computes their product using three nested loops. It checks that the number of columns of the first matrix equals the number of rows of the second before multiplying.

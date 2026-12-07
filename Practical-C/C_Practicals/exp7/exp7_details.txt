@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 7
+
+AIM
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+DESCRIPTION
+This program demonstrates the main groups of operators in C. Each operation is applied to sample values and the result is displayed with a clear label, including the difference between pre- and post-increment and the working of bitwise operators.

@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 10
+
+AIM
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+DESCRIPTION
+The program reads the marks of a student and assigns a grade using an else-if ladder. It then uses a switch-case on the grade to display a remark such as Excellent, Good or Fail.

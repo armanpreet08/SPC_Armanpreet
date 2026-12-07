@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 21
+
+AIM
+Experiment with auto, static, register, and extern variables.
+
+DESCRIPTION
+The program demonstrates the four storage classes of C. It shows the scope, lifetime and default value of each: auto for ordinary local variables, static for values that persist between function calls, register for variables suggested to be kept in a CPU register, and extern for global variables shared across files or functions.

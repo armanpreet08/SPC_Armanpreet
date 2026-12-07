@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 6
+
+AIM
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+DESCRIPTION
+The program prints the size of the basic data types (int, float, double, char) and their modifiers (short, long, signed, unsigned) using the sizeof() operator. It also performs sample arithmetic on these types.

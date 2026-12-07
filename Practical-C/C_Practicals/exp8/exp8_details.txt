@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 8
+
+AIM
+Write a program using the ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+DESCRIPTION
+The conditional (ternary) operator ?: is used to find the largest of three numbers in a single expression. The program also shows implicit and explicit type casting between int, float and char and its effect on the values.

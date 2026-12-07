@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 28
+
+AIM
+Create a program to add two complex numbers using the concept of structures in C.
+
+DESCRIPTION
+A structure with a real part and an imaginary part represents a complex number. The program reads two complex numbers, adds the real parts and the imaginary parts separately and prints the result.

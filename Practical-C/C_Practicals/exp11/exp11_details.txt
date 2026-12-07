@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 11
+
+AIM
+Create a program using a while loop to print the sum of the first n natural numbers.
+
+DESCRIPTION
+The program reads a value n and uses a while loop to add the numbers from 1 to n. It shows the three parts of a loop: initialisation, condition and update.

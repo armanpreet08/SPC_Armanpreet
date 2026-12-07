@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 3
+
+AIM
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+DESCRIPTION
+This program uses #include and #define to create symbolic constants and simple macros. It also shows that comments are removed by the preprocessor and have no effect on the output of the program.

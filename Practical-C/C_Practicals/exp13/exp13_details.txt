@@ -1,0 +1,8 @@
+Subject      : Programming in C (Lab)
+Experiment No: 13
+
+AIM
+Create a program to count the digits in a number and then print the reverse of the number.
+
+DESCRIPTION
+Using a loop with the division and modulus operators, the program counts how many digits a number has and builds its reverse. For example, 1234 has 4 digits and its reverse is 4321.
